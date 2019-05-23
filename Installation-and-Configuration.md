@@ -1,0 +1,1 @@
+The package can be installed via Nuget package for your EPiServer site. Once installed, the _modules/_protected_ folder will be populated with the resources for the module. A transform will also be applied to your web.config to add the module to the <protectedModules> configuration. From there, the tool should be accessible in the tools section of EPiServer Admin.
