@@ -1,7 +1,21 @@
-The package can be installed via Nuget package for your EPiServer site. 
+# Find Content Usage Installation Guide
 
-Once installed: 
-1. The _modules/_protected_ folder will be populated with the resources for the module. 
-2. A transform will also be applied to your web.config to add the module to the <protectedModules> configuration. 
+This document provides specifications around the admin tool installation for version(s) 1.0.0 - 1.0.1
 
-From there, the tool should be accessible in the tools section of EPiServer Admin.
+## Installation
+
+Installation is done as a standard nuget package install. The required views for the Find Content Usages admin tool are 
+added under modules/_protected. 
+
+An update to the Web.config file is required for the module to run correctly. It is detailed below.
+
+
+## Update Web.config
+
+In order to give access to the modules/_protected folder, the <protectedModule> node under <episerver.shell> in your web.config
+must be updated to add the new module. This will be done automatically upon installation using transforms. The resulting configuration will have
+the following added: 
+
+```xml
+<add name="NansenContentUsage" />
+```
